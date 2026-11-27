@@ -7,7 +7,6 @@ INCLUDEPATH += $$DESTDIR
 
 TEMPLATE        = lib
 CONFIG         += plugin
-QMAKE_CXXFLAGS  = -std=c++11
 QMAKE_LFLAGS   += -s
 LIBS           += 
 QT             += widgets
@@ -20,4 +19,3 @@ unix {
     target.path = /usr/local/share/photoquick/plugins
 }
 
-CONFIG -= debug_and_release debug

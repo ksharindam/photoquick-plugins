@@ -21,17 +21,14 @@ Check [here](https://github.com/ImageProcessing-ElectronicPublications/photoquic
 * barcode-generator  
 * pixart-scaler  
 
-### Runtime Dependencies
-* libqtcore4  
-* libqtgui4  
+### Runtime Extra Dependencies
 * libgomp1  
 
-### Build 
-
-#### Linux
+### Build (Linux)
 Install dependencies...  
 **Build dependencies ...**  
- * libqt4-dev  
+ * qt6-base-dev  
+ * build-essential  
 
 To build this program, extract the source code zip.  
 Open terminal and change directory to src/  
@@ -39,25 +36,11 @@ Then run these commands to compile...
 ```
 qmake  
 make -j4  
-```
-
-#### Windows
-Download Qt 4.8.7 and minGW32  
-Add Qt/4.8.7/bin directory and mingw32/bin directory in PATH environment variable.  
-In src directory open Command Line.  
-Run command...  
-```sh
-qmake
-make -j4
-```
-
-### Install (Linux)
-```sh
-sudo make install
+sudo make install  
 ```
 
 ### Links
 
 * https://github.com/ksharindam/photoquick
 * https://github.com/ImageProcessing-ElectronicPublications/photoquick
-*  https://github.com/ImageProcessing-ElectronicPublications/photoquick-plugins
+* https://github.com/ImageProcessing-ElectronicPublications/photoquick-plugins  
